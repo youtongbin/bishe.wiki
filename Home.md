@@ -384,6 +384,7 @@ response
 
 ### 3、用户授权-----待完善【点击-弹窗-确定-修改】
 request【1、管理员，2、普通员工】
+
 http://localhost:8080/bishe/user_manage/make_power.do
 ```
 Integer applyId
